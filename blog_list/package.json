@@ -1,0 +1,30 @@
+{
+  "name": "blog_list",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "react"
+  ],
+  "license": "ISC",
+  "author": "ProOne48",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "NODE_ENV=production node index.js",
+    "dev": "NODE_ENV=development nodemon index.js",
+    "test": "NODE_ENV=test node --test",
+    "debug-test": "node --test --test-name-pattern='Favourite'"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4",
+    "morgan": "^1.12.1"
+  },
+  "devDependencies": {
+    "fly": "^4.6.16",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.3.2"
+  }
+}
